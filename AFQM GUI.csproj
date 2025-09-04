@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <ApplicationIcon>AFQMM.ico</ApplicationIcon>
+    <RuntimeFrameworkVersion>9.0.8</RuntimeFrameworkVersion>
+    <RootNamespace>AFQM_GUI</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  <!-- Ensure content files are extracted next to the single-file exe 
+  <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract> -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Tomlyn" Version="0.19.0" />
+  </ItemGroup>
+
+  <!-- Static assets (must exist in project directory) 
+  <ItemGroup>
+    <Content Include="knocktmm.gif">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="rendmm.gif">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Xylomylo Free.ttf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup> -->
+
+</Project>
